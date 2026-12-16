@@ -138,6 +138,7 @@ Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online
 * [Software Carpentry lessons in MATLAB](http://swcarpentry.github.io/matlab-novice-inflammation/) - Teaching basic lab skills for research computing.
 * [Control Tutorials for MATLAB and Simulink](http://ctms.engin.umich.edu/CTMS/index.php?aux=Home) - This site contains quite a bit control theory, some practical applications and how to implement these in MATLAB and SimuLink.
 * [Rosetta Code (MATLAB category)](http://rosettacode.org/wiki/Category:MATLAB) - Rosetta Code is a community comparing algorithms in different languages.
+* [matlab-mentor-resources](https://github.com/abdulla769-dev/matlab-mentor-resources) - Free MIT-licensed MATLAB exercises, cheat sheets and lab-workflow scripts for students, companion to THE MATLAB MENTOR YouTube channel.
 
 ## MATLAB-like environments
 
