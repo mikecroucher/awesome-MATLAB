@@ -138,6 +138,7 @@ Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online
 * [Software Carpentry lessons in MATLAB](http://swcarpentry.github.io/matlab-novice-inflammation/) - Teaching basic lab skills for research computing.
 * [Control Tutorials for MATLAB and Simulink](http://ctms.engin.umich.edu/CTMS/index.php?aux=Home) - This site contains quite a bit control theory, some practical applications and how to implement these in MATLAB and SimuLink.
 * [Rosetta Code (MATLAB category)](http://rosettacode.org/wiki/Category:MATLAB) - Rosetta Code is a community comparing algorithms in different languages.
+* [MATLAB Student Project Template](https://github.com/sharifpr-ir/matlab-student-project-template) - A small tested example project for students (1D heat conduction) with a config file, comparison with the exact solution, a grid study and tests. Runs in MATLAB and Octave, README in Persian with an English summary.
 
 ## MATLAB-like environments
 
